@@ -868,3 +868,23 @@ body {
         height: 220px;
     }
 }
+
+/* Make mobile navigation easier to tap. */
+@media (max-width: 850px) {
+    nav {
+        gap: 0;
+        max-height: calc(100vh - 76px);
+        overflow-y: auto;
+    }
+    nav a {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        min-height: 44px;
+        font-size: 16px;
+    }
+    .menu {
+        min-width: 44px;
+        min-height: 44px;
+    }
+}
